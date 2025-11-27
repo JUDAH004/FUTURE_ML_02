@@ -517,18 +517,12 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 📧 Contact
 
-**Project Maintainer**: Your Name  
-**Email**: your.email@example.com  
-**LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/yourprofile)  
-**GitHub**: [@yourusername](https://github.com/yourusername)
+**Project Maintainer**: Judah Samuel  
+**Email**: judahsamuel.19.email@example.com  
+**LinkedIn**: (judahsamuel)  
+**GitHub**: (JUDAH004)
 
 ---
 
@@ -554,7 +548,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### ⭐ Star this repository if you find it helpful!
 
-**Built with ❤️ for data-driven customer retention**
 
 [🔝 Back to Top](#-telco-customer-churn-prediction-system)
 
